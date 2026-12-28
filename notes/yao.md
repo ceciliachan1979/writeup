@@ -48,7 +48,7 @@ $$
 n - \left[0 \times \frac{5}{6} + \frac{1}{6} \times 5n\right] = \frac{n}{6}
 $$
 
-所以呢個 case 嘅 worst case cost 係 $100/6$。$100/10 = 10$ 係 loose lower bound，因為佢細過或者等於 $100/6$。
+所以呢個 case 嘅 worst case cost 係 $100/6$。 $100/10 = 10$ 係 loose lower bound，因為佢細過或者等於 $100/6$。
 
 > 為咗簡化，呢個 case 得一個 algorithm，唔係 best algorithm still requires ⋯
 
@@ -66,7 +66,7 @@ $$
 
 我哋用 seed $r$ 代表個 algorithm 嘅所有 random choices。固定咗 $r$，同一個 input 就會有同一串 comparisons。
 
-由於我哋只係得一個要求，就係 error rate $\le 1/3$，所以我哋就由 error rate 入手。Define $S(x, r) = 1$ or $0$；$S$，即係 succeed，代表緊 $x$ 呢個 input 同 $r$ 呢個 seed 最終係有定係冇 error。當然冇 error 係 1，有 error 係 0。
+由於我哋只係得一個要求，就係 error rate $\le 1/3$，所以我哋就由 error rate 入手。Define $S(x, r) = 1$ or $0$； $S$，即係 succeed，代表緊 $x$ 呢個 input 同 $r$ 呢個 seed 最終係有定係冇 error。當然冇 error 係 1，有 error 係 0。
 
 用符號寫，要求就係 for all inputs $x$：
 
